@@ -1,0 +1,371 @@
+*
+{
+margin:0 ;
+padding: 0;
+font-family: "Open Sans", sans-serif;
+box-sizing: border-box;
+}
+
+.logo{
+    text-align: center;
+    margin: 0 auto;
+    padding: 20px 0px;
+    border-radius: 5px;
+}
+
+.nav-links{
+    background-color: #003049;
+    text-align: center;
+}
+
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px 20px;
+    position:relative;
+}
+
+.nav-links ul li a{
+  color: wheat;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+
+}
+
+.banner{
+width: 100%;
+min-height: 70vh;
+background: url('banner/wallpaperflare.com_wallpaper\ \(3\).jpg') no-repeat;
+background-size: cover;
+position: relative;
+}
+
+.text-block{
+    width: 80%;
+    color: wheat;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%,-50%);
+}
+
+.text-block h1{
+    font-size: 60px;
+}
+
+.text-block p{
+    font-size: 16px;
+}
+
+.button{
+    text-decoration: none;
+    display: inline-block;
+    color: wheat;
+    border: 2px solid wheat;
+    border-radius: 10px;
+    padding: 12px 40px;
+    font-size: 15px;
+    position: relative;
+   background: transparent;
+    margin: 20px 0px 0px 0px;
+}
+
+.button:hover{
+border: 2px solid #003049;
+background-color: #003049;
+transition: 0.5s;
+}
+
+.sec-but{
+    text-decoration: none;
+    display: inline-block;
+    color: wheat;
+    border: 2px solid #003049;
+    padding: 12px 40px;
+    font-size: 15px;
+    position: relative;
+   background: transparent;
+    margin: 20px 0px 0px 0px;
+    border-radius: 5px;
+}
+
+.sec-but:hover{
+border: 2px solid #003049;
+background-color: #003049;
+transition: 0.5s;
+}
+
+.black{
+    text-decoration: none;
+    display: inline-block;
+    color: wheat;
+    border: 2px solid #003049;
+    border-radius: 10px;
+    padding: 12px 40px;
+    font-size: 15px;
+    position: relative;
+   background: transparent;
+    margin: 20px 0px 0px 140px;
+    
+}
+
+.black:hover{
+border: 2px solid #003049;
+background-color: #003049;
+transition: 0.5s;
+}
+
+nav .fa-solid{
+    display: none;
+}
+
+@media (max-width: 768px){
+    nav .fa-bars{
+        display: block;
+    }
+   
+    .fa-bars{
+        position: absolute;
+        left: 10px;
+        top: 28px;
+        font-size: 22px;
+    }
+
+    .text-block h1{
+        font-size: 36px;
+    }
+
+.nav-links ul li{
+    display: block;
+}    
+
+.nav-links{
+    position: absolute;
+    background-color: aqua;
+    height: 100vh;
+    width: 200px;
+    text-align: left;
+    z-index: 2;
+    top:0;
+    left: -200px;
+}
+
+.nav-links .fa-solid{
+    display: block;
+    color: whitesmoke;
+    margin: 10px;
+    font-size: 22px;
+    cursor: pointer;
+}
+}
+
+/* Grid system */
+.col-1 { width:8.33%;}
+.col-2 { width:16.66%;}
+.col-3 {width:25%;}
+.col-4 {width:33.33%;}
+.col-5 {width:41.66%;}
+.col-6 {width:50%;}
+.col-7 {width:58.33%;}
+.col-8 {width:66.66%;}
+.col-9 {width:75%;}
+.col-10 {width:83.33%;}
+.col-11 {width:91.66%;}
+.col-12 {width:100%;}
+
+.row::after{
+    content: "";
+    clear: both;
+    display: table;
+    
+}
+
+[class*="col-"]{
+    float: left;
+    padding: 15px;
+    
+    
+}
+.container{
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+@media (max-width: 768px){
+container{
+    width: 750px;
+}
+}
+@media (max-width: 992px)
+{
+    container{
+        width: 970px;
+    }
+    }
+@media (max-width: 1200px)
+{
+    container{
+        width: 1170px;
+    }
+    }
+/* Grid system */
+
+
+.heading{
+    text-align: center;
+    padding: 40px 0px 20px 0px;
+    color: wheat;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.stbanner{
+    background-color: white;
+    padding:20px ;
+    text-align: center;
+}
+
+.img-res{
+    max-width: 100%;
+    height: auto;
+}
+
+footer{
+    background-color: #003049;
+    padding: 80px 0px;
+    color: wheat;
+
+}
+
+.footer-menu li{
+    list-style: none;
+    display: block;
+    padding: 10px 16px;
+    position:relative;
+}
+
+footer h3{
+    padding-bottom: 20px;
+}
+
+.copyright{
+    background-color: #003049;
+ color: wheat;
+ text-align: center;
+ font-weight: bold;
+ padding-bottom: 20px;
+    
+}
+
+.inner-banner{
+        width: 100%;
+        min-height: 30vh;
+        background: url(/banner/wallpaperflare.com_wallpaper\ \(3\).jpg);
+        background-size: cover;
+        position: relative;
+        
+}
+
+.p40{
+    padding: 40px 0px;
+}
+
+.blade{
+    color: #003049;
+    font-weight: bold;
+}
+
+.clo{
+    color: #003049;
+    font-weight: bold;
+}
+
+
+
+.bla{
+    text-align: center;
+}
+.uni{
+    text-align: center;
+}
+.ori{
+    text-align: center;
+}
+.sh{
+    text-align: center;
+}
+.shop{
+    text-align: center;
+
+}
+
+
+.full{
+    background-color:#1b4965;
+    
+}
+
+.bye{
+    background-color: #676b46;
+}
+
+.hyy{
+    background-color:#1b4965 ;
+}
+
+
+.got{
+    background-color: #f8e0bc;
+}
+
+input[type=text]{
+    width:100%;
+    padding: 12px 20px;
+    margin:8px 0;
+    box-sizing: border-box;
+
+}
+
+.textarea{
+    width: 100%;
+    padding: 200px;
+    box-sizing: border-box;
+    height: 200px;
+}
+
+input[type=submit]
+{
+    text-decoration: none;
+    display: inline-block;
+    color: green;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 12px 40px;
+    font-size: 15px;
+    position: relative;
+   background: transparent;
+    margin: 20px 0px 0px 0px;
+    cursor:pointer;
+}
+
+
+.here{
+    float: left;
+}
+
+
+
+
+
+
+
+
+
+
+
+
